@@ -1,8 +1,8 @@
 {
-  "version": "v3.4.2",
-  "upstream_sha": "b6b4b80df113656bfa4872cab31c7319e89438a9",
-  "build_key": "b4492d910bac410da44c68e6f3524b54c21b0fec712563f7103430362e3388fa",
-  "recipe_commit": "ad67fbe2d30dab609d52faa525279a836f6df7d1",
-  "image_digest": "sha256:20b74619ec9589a46975ff10916d491cd0e9613964a6f408bcc218d39bba9c0b",
-  "run_url": "https://github.com/sarpedondev/immich-custom-build/actions/runs/45649744176"
+  "version": "v3.4.3",
+  "upstream_sha": "3cda48cf1587ab1d7bece6a52418bc78b4f98789",
+  "build_key": "d3eea2552a8a09ef5be031716db07207c55985fd7158bc47d80cfb6319260bec",
+  "recipe_commit": "2be8f736e968d2f1ad67a7615cb78a1ab229f15d",
+  "image_digest": "sha256:1c5d87529b97d47d69a13c57913a96b2c922f391976b80a6aa4480d2ffd9f057",
+  "run_url": "https://github.com/sarpedondev/immich-custom-build/actions/runs/49871660983"
 }
